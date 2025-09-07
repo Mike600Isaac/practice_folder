@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="Micheal Isaac">
+	<meta name="description" content="practising to perfect switch, functions, variable scope and nested functions">
+	<meta name="robot" content="index, follow">
+
+<link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" type="text/css" href="style.css">
+
+<link rel="stylesheet" type="text/css" href="fontawesome/css/all.css">
+
+	<title>Switch Control Statement</title>
+
+
+</head>
+
+<body style="background-color: orange;">
+
+	<div class="container text-dark">
+
+		<!-- First Class Exercise 1: developing a simple web calculator -->
+		<div class="row">
+			<div class="my-4 col-sm-6">
+				<h1 >Javascript Calculator</h1>
+				<hr>
+				<div>
+					<label for="num1" class="form-label fw-bold">*Number 1</label>
+					<input class='form-control' type="" name="num1" id="num1" placeholder="Enter First Number">
+				</div>
+
+				<div>
+					<label for="num2" class="form-label fw-bold"> <span class="text-danger">*</span>Number 2</label>
+					<input class="form-control" type="" name="num2" id="num2" placeholder="Enter second Number">
+				</div>
+
+
+			</div>
+		</div>
+
+		<div class="row">
+			<div class="col-sm-4 col-md-4">
+				<button type="button" class="btn btn-primary" onclick="
+
+				// Reading values that user entered
+				var input_1 = document.getElementById('num1').value;
+				var input_2 = document.getElementById('num2').value;
+				
+				// summation values after users entries
+				sum = Number(input_1) + Number(input_2);
+				// alert(sum);
+				document.getElementById('output').innerText = sum;
+
+				// used to clear input value entered by users
+				document.getElementById('num1').value = '';
+				document.getElementById('num2').value = '';
+				">Add</button>
+				<button type="button" class="btn btn-warning" onclick="
+
+				// Reading values that user entered
+				var input_1 = document.getElementById('num1').value;
+				var input_2 = document.getElementById('num2').value;
+
+				// summation values after users entries
+				sub = Number(input_1) - Number(input_2);
+				// alert(sum);
+				document.getElementById('output').innerText = sub;
+
+				// used to clear input value entered by users
+				document.getElementById('num1').value = '';
+				document.getElementById('num2').value = '';
+				">Subtract</button>
+				<button type="button" class="btn btn-info" onclick="
+
+
+				// Reading values that user entered
+				var input_1 = document.getElementById('num1').value;
+				var input_2 = document.getElementById('num2').value;
+				
+				// summation values after users entries
+				mod = Number(input_1) % Number(input_2);
+				// alert(sum);
+				document.getElementById('output').innerText = mod;
+
+				// used to clear input value entered by users
+				document.getElementById('num1').value = '';
+				document.getElementById('num2').value = '';
+				">%</button>
+		
+				<button type="button" class="btn btn-danger" onclick="
+				document.getElementById('output').innerText = '';
+				">Delete</button>
+			</div>
+
+			<div class="col-sm-2 col-md-2">
+				<h3 class="border border-white border-3 rounded-2 h-100 px-2 my-auto" id="output"></h3>
+			</div>
+		</div>
+
+
+		<!-- First Class Exercise 2: Creating Likes using -->
+		<div class=" my-5">
+			<button type="button" class="btn btn-primary" id="like" onclick="
+
+			socialLike();
+			"><i class="fa-solid fa-thumbs-up"></i> Like Page</button>
+		</div>
+	</div>
+
+
+</button>
+	<!-- ======Practice Question: Creating Likes using====== -->
+	<form class="container" action="" method="get">
+		<h1 class="">User Registration Form</h1>
+		<p><span class="text-danger">*</span>All fields are required</p>
+		<div class="w-50">
+			<div class="">
+				<label class="form-label" for="user">Username</label>
+				<input type="text" name="user" class="form-control" id="user" placeholder="Enter Username">
+				<p id="userError" class="text-danger small"> </p>
+			</div>
+			<div class="">
+				<label class="form-label" for="pwd">Password</label>
+				<input type="password" name="pwd" class="form-control" id="pwd" placeholder="Password">
+				<p id="passwordError_1" class="text-danger small"></p>
+			</div>
+			<div class="">
+				<label class="form-label" for="pwd-confirm">Confirm Password</label>
+				<input type="password" name="pwd_confirm" class="form-control" id="pwd_confirm" placeholder="Confirm Password">
+				<p id="passwordError_2" class="text-danger small"></p>
+			</div>
+			<div class="my-3">
+				<button type="button" class="btn btn-primary w-100" onclick="
+				handleSubmit();
+				">Register</button>
+			</div>
+		</div>
+	</form>
+
+
+	<script src="bootstrap/js/bootstrap.bundle.js" type="text/javascript"> </script>
+	<script type="text/javascript">
+	 	// Creating and calling or invoking a js function
+	 	// let phoneNumber = 90538227755;
+		function scamAlert() {
+			 phoneNumber = 08036810966;
+			// alert("You can contact us on "+ phoneNumber);
+		}
+
+		scamAlert();
+		// alert(phoneNumber);
+
+		var like = 1;
+		function socialLike() {
+			if( like == 0) {
+				// alert(like + " Like");
+				document.getElementById("like").innerHTML = like +  ' Like';
+			} else {
+				// alert(like + " Likes");
+				document.getElementById("like").innerText = like + " Likes"
+			}
+			like++;
+		}
+
+
+		//Function for form validation
+		function handleSubmit() {
+			// alert("It is valid for now!.....");
+			var users = document.getElementById('user').value;
+			var user = users.trim();
+			var pwd = document.getElementById('pwd').value;
+			var pwd_confirm = document.getElementById('pwd_confirm').value;
+			// alert(user);
+
+			if(user == "") {
+				document.getElementById('userError').innerText ='username is empty, kindly enter a valid username';
+				document.getElementById('user').style ='border: 2px solid red ';
+			} 
+			
+			if( pwd == "") {
+				document.getElementById('passwordError_1').innerText ='password is empty, kindly enter a valid password';
+				document.getElementById('pwd').style ='border: 2px solid red ';
+			}
+			if(pwd_confirm == "") {
+				document.getElementById('passwordError_2').innerText ='password is empty, kindly enter a valid confirm password';
+				document.getElementById('pwd_confirm').style ='border: 2px solid red ';
+			}
+			if( pwd != pwd_confirm) {
+				document.getElementById('passwordError_2').innerText ='the 2 passwords must match';
+				document.getElementById('pwd_confirm').style ='border: 2px solid red ';
+			} else {
+
+			}
+		}
+	</script>
+</body>
+</html>

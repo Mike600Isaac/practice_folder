@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Examples and Exercise</title>
+</head>
+
+
+
+<body style="background-color: orange;" id="bodyElement">
+
+
+	<!-- //Quiz 1 -->
+	<button id="quizbutton" onclick="
+
+	// using if-else control statement
+	var userInput = prompt('Enter any number of your choice');
+
+	if (userInput > 5) {
+		alert('Sorry, ' + userInput + ' is NOT available')
+	} else {
+		alert(userInput + ' is available');
+	}
+	">Start Quiz</button>
+
+	<button type="button" onclick="
+
+
+	// <!-- ======Quiz 2 in class======== -->
+	var userColor = prompt('Type any color of your choice');
+	document.getElementById('bodyElement').style = 'background-color:' + userColor;
+	document.getElementById('quizbutton').style = ' padding: 10px; color: white; background-color: green; border: none; border-radius: 5px; font-weight: 600;';
+	this.style = ' padding: 10px; color: white; background-color: black; border: none; border-radius: 5px; font-weight: 600;';
+
+	">Choice Color</button>
+
+
+	<!-- =========Quiz 4=========== -->
+	<div style=" margin: 50px;">
+		<label>Enter your Gender</label> <input type="text" name="" id="gender"> <button type="button" onclick="
+
+		// var gender = document.getElementById('gender').value;
+		// var genderCase = gender.toLowerCase();
+		// if(genderCase == 'female') {
+		// 	alert('shoes and bags are available');
+		// } else if (genderCase == 'male') {
+		// 	alert('phone is available');
+		// } else {
+		// 	alert('Sorry, no product match found');
+		// }
+		">GO!</button>
+	</div>
+
+	<label>Are you coughing</label> <br>
+	<select id='sel-1'>
+		<option value="Yes">Yes</option>
+		<option value="No">No</option>
+	</select> <br>
+
+	<label>Did you travel out of Nigeria within the last 6 months</label><br>
+	<select id='sel-2'>
+		<option value="Yes">Yes</option>
+		<option value="No">No</option>
+	</select> <br><br>
+
+	<button type="button" onclick="
+
+
+	var opt_1 = document.getElementById('sel-1'). value;
+	var opt_2 = document.getElementById('sel-2'). value;
+	if (opt_1 == 'No' && opt_2 == 'No') {
+		alert('please stay safe');
+	} else if (opt_1 == 'Yes' || opt_2 == 'No') {
+	alert('go for test');
+	} else {
+		alert('go for test');
+	}
+	">Diagnose</button>
+
+
+
+	<script type="text/javascript">
+		// var age = prompt("How old are you?");
+		// if (age >= 18) {
+		// 	alert("You are not a child!");
+		// }
+		
+		// <!-- ======Quiz 3 in class // multiple if..else statement======== -->
+	// var userGender = prompt("Kindly type in your gender");
+	// // var gender = userGender.toLowerCase();
+	// if ( userGender.toLowerCase(); == 'female') {
+	// 	alert('shoes and bags are available');
+	// } else if (userGender.toUpperCase(); == 'male') {
+	// 	alert('phone is available');
+	// } else {
+	// 	alert('sorry, no product match found');
+	// }
+
+	// <!-- =======multiple if statement======== -->
+	// var userGender = prompt("Kindly type in your gender");
+	// // var gender = userGender.toLowerCase();
+	// if ( userGender.toLowerCase() == 'female') {
+	// 	alert('You are a female');
+	// } 
+	// if (userGender.toUpperCase() == 'FEMALE') {
+	// 	alert('You are a female CAPITALIZED');
+	// } 
+
+	// To check if field is empty we can use field.length==0; or field == '';
+
+	//Combination Multiple Operators Using LOGIC OR, AND and NOT ! operators
+
+	</script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Javascript Intro</title>
+
+	<style>
+		[type="button"] {
+		margin: 50px;
+		padding: 10px;
+		background-color: brown;
+		color: white;
+		border: none;
+		cursor: pointer;
+		}
+	</style>
+</head>
+
+<body>
+	<!-- Creating web page with interaction using js -->
+
+	<!-- Inline JS Placement: placing inside the opening tag of html tag-->
+	<input type="button" name="Disk" value="Format Disk" onclick=" return confirm('Are you really sure format disk?');">
+
+	<!-- Internal JS Placement created using the script tag at the body closing tag-->
+	<script type="text/javascript">
+		// Internal JS using the script tag; the js codes are written within the opening and closing tags
+		// Keywords are words are used by computer to perform specific things 
+		// could also say that key words are reserved words that are unique to the programming language to perform a specific task, they have specific meaning to the program
+
+		// This here is my single line comment
+
+		/* 
+			This here is my multiple lines comment
+			They are ignored by the interpreter
+		*/
+
+
+		// Here comes declaration of variables
+		//Variable are name storage; they are used to store data
+		// var variableName = "Micheal Isaac";
+		// var age = 40;
+		// alert(age);
+
+		// updated value
+		// var variableName = 'milkyTech';
+		// alert(variableName);
+
+		//There are different primitive datatypes that can be stored
+		// 1. string: store words, letters e.t.c  could be double "" or single quote '' and the examples are above
+
+
+		// 2. Number:integers This is simply a whole number
+		// var wholeNum =  239;
+		// alert(wholeNum);
+
+		// 3. float: this is simply a decimal number
+		// var decNum =  245.34;
+		// alert(decNum);
+
+		// 4. bigit; very large integers
+		// var number =  9999999999999999;
+		// alert(number);
+
+		// 5. boolean this is true or false value also use for logic
+		// var isPresent = true;
+		// alert(isPresent);
+
+		// 6. null value is set to no value
+		// var products = null;
+		// window.alert(products);
+
+		// 7. undefined when value is not set; that is none of the datatypes above value was assign e.g
+		// var value;
+		// alert(value);
+		// var score;
+		// alert(score);
+
+		/* Valid Naming Convention for a variable
+			the first letter could either be a letter or underscore
+			The others can either be letter, number and underscore characters
+			Space and special symbols are not allowed
+			They can't also contain keywords or reserved words
+			Variables are case sensitive
+
+			Types of variable naming conventions: 
+			-camel case: js convent, first word is lower case and all other word first letter is capitalized; pascalcase: every word starts Uppercase; hyphen(kebab case): every letter is small letter separated by hyphen; underscore(snake case): all lower case and separated by underscore;
+		*/
+
+
+	</script>
+	<script src="index.js" type="text/javascript"></script>
+</body>
+</html>
